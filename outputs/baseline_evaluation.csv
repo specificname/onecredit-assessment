@@ -1,0 +1,11 @@
+﻿Registration Number,Company,Selection Reason,Factual Accuracy (1-5),Coverage (1-5),Relevance (1-5),Readability (1-5),Errors or Missing Facts,Evaluation Notes
+SYN-000923,Everbright Mega Kopi Sdn. Bhd.,Declining revenue and negative cash flow,5,4,4,4,,
+SYN-001203,Pacific Seri Freight Sdn. Bhd.,Missing financials and plaintiff case,5,4,4,4,,
+SYN-000545,Cahaya Golden Systems Sdn. Bhd.,Winding-up status and litigation,5,3,2,4,The summary does not highlight the winding-up petition with judgment entered.,"The baseline correctly identifies the company's status and litigation count, but its rule for selecting a representative case does not adequately prioritise legal significance."
+SYN-000785,Sejahtera Cahaya Technologies Sdn. Bhd.,Net loss and negative cash flow,5,4,4,4,,
+SYN-001158,Bestari Kirana Ladang Sdn. Bhd.,Only one financial year,5,4,4,4,,
+SYN-000397,Pacific Pacific Education Sdn. Bhd.,Multiple litigation cases,5,3,2,4,"The summary omits a significant settled debt recovery case with a stated claim of RM7.43 million and two cases marked ""Judgment entered.""","The baseline accurately captures the visible litigation details and provides a clear overview of the company. However, it fails to prioritise material litigation cases, selecting a smaller pending tenancy dispute while overlooking larger claims and cases with judgments entered. The summary would benefit from more comprehensive and context-aware case selection. Financial and ownership figures require separate verification."
+SYN-001645,Unity Cahaya Bina Sdn. Bhd.,No financial flags or litigation,5,4,4,4,,
+SYN-000029,Unity Global Trading Sdn. Bhd.,Negative free cash flow,5,4,4,4,,
+SYN-000451,Mutiara Delima Bakery Sdn. Bhd.,Financial flags and litigation,5,3,4,4,,"The nature of business is written in Malay, maybe can change it to English"
+SYN-000333,Gemilang Harmoni Enterprise Sdn. Bhd.,Missing financial statements,5,5,5,4,,

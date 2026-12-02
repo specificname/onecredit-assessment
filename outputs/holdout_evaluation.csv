@@ -1,0 +1,41 @@
+﻿Registration Number,Company,Approach,Word Count,Factual Accuracy (1-5),Coverage (1-5),Relevance (1-5),Readability (1-5),Error Category,Errors or Missing Facts,Evaluation Notes
+SYN-001829,Murni Bestari Tech Sdn. Bhd.,Rule-based baseline,95,4,3,3,3,,,It does not mention all the litigation cases.
+SYN-001829,Murni Bestari Tech Sdn. Bhd.,LLM Version 8,171,5,5,5,5,,Factual error; location inference,"Director-role attribution is reversed: source says Director 1 is Managing Director and Director 2 is Executive Director; summary assigns them in the opposite order by using respectively. Source records Labuan as a state, not proven place of incorporation."
+SYN-001355,Teguh Cahaya Medical Sdn. Bhd.,Rule-based baseline,75,5,3,3,3,,,
+SYN-001355,Teguh Cahaya Medical Sdn. Bhd.,LLM Version 8,145,5,5,5,5,,,
+SYN-001212,Sinar Sinar Pelancongan Sdn. Bhd.,Rule-based baseline,110,3,3,3,3,,,It does not mention all the litigation cases.
+SYN-001212,Sinar Sinar Pelancongan Sdn. Bhd.,LLM Version 8,178,4,3,3,4,,Material omission,"The company is recorded as winding up. Of three judgment-entered cases, the LLM highlights the RM300,800 winding-up petition yet omits CASE-2021-3977: another winding-up petition with judgment-entered status and a stated RM9,468,400 claim. This is a major materiality omission, not evidence that the claim was awarded."
+SYN-001618,Sejahtera Kirana Resort Sdn. Bhd.,Rule-based baseline,97,5,4,4,3,,,
+SYN-001618,Sejahtera Kirana Resort Sdn. Bhd.,LLM Version 8,137,5,5,5,5,,,
+SYN-000476,Kirana Everbright Packaging Sdn. Bhd.,Rule-based baseline,78,5,4,4,3,,,
+SYN-000476,Kirana Everbright Packaging Sdn. Bhd.,LLM Version 8,152,5,5,5,5,,,
+SYN-001970,Teguh Sinar Food Sdn. Bhd.,Rule-based baseline,97,3,3,3,3,,,It does not mention all the litigation cases.
+SYN-001970,Teguh Sinar Food Sdn. Bhd.,LLM Version 8,172,5,5,5,5,,,
+SYN-001894,Kirana Mutiara Farm Sdn. Bhd.,Rule-based baseline,104,4,4,4,3,,,It does not mention all the litigation cases.
+SYN-001894,Kirana Mutiara Farm Sdn. Bhd.,LLM Version 8,165,5,5,5,5,,,
+SYN-000148,Indah Prima Medical Sdn. Bhd.,Rule-based baseline,93,5,4,4,3,,,
+SYN-000148,Indah Prima Medical Sdn. Bhd.,LLM Version 8,152,5,5,5,5,,,
+SYN-001085,Global Murni Plastik Sdn. Bhd.,Rule-based baseline,74,5,4,4,3,,,
+SYN-001085,Global Murni Plastik Sdn. Bhd.,LLM Version 8,139,5,5,5,5,,,
+SYN-001389,Everbright Prima Homestay Sdn. Bhd.,Rule-based baseline,93,4,4,4,3,,,It does not mention all the litigation cases.
+SYN-001389,Everbright Prima Homestay Sdn. Bhd.,LLM Version 8,177,5,5,5,5,,,
+SYN-000267,Global Everbright Store Sdn. Bhd.,Rule-based baseline,106,4,4,4,3,,,It does not mention all the litigation cases.
+SYN-000267,Global Everbright Store Sdn. Bhd.,LLM Version 8,180,5,5,5,5,,,
+SYN-001294,Maju Jaya Management Sdn. Bhd.,Rule-based baseline,85,5,4,4,3,,,
+SYN-001294,Maju Jaya Management Sdn. Bhd.,LLM Version 8,154,4,4,4,5,,Unsupported interpretation; internal inconsistency; material omission,"Source has FY2024 revenue RM10,153,873, but LLM omits it. It says both that no litigation cases are recorded and that no litigation information is available. Leverage ratio 0.4909 is called moderate gearing without a defined ratio benchmark; Pahang is only source state."
+SYN-000282,Delima Pacific Academy Sdn. Bhd.,Rule-based baseline,77,5,3,3,3,,,
+SYN-000282,Delima Pacific Academy Sdn. Bhd.,LLM Version 8,150,5,5,5,5,,,
+SYN-000302,Global Pacific Perunding Sdn. Bhd.,Rule-based baseline,60,5,5,5,4,,,
+SYN-000302,Global Pacific Perunding Sdn. Bhd.,LLM Version 8,161,5,5,5,5,,,
+SYN-000510,Seri Jaya Store Sdn. Bhd.,Rule-based baseline,87,4,4,4,3,,,
+SYN-000510,Seri Jaya Store Sdn. Bhd.,LLM Version 8,164,5,5,5,5,,,
+SYN-000511,Sinar Everbright Trading Sdn. Bhd.,Rule-based baseline,86,4,4,4,3,,,
+SYN-000511,Sinar Everbright Trading Sdn. Bhd.,LLM Version 8,176,5,5,5,5,,,
+SYN-000546,Gemilang Mega Systems Sdn. Bhd.,Rule-based baseline,76,5,4,4,3,,,
+SYN-000546,Gemilang Mega Systems Sdn. Bhd.,LLM Version 8,146,5,5,5,5,,,
+SYN-000067,Jaya Prima Travel Sdn. Bhd.,Rule-based baseline,96,5,4,4,3,,,
+SYN-000067,Jaya Prima Travel Sdn. Bhd.,LLM Version 8,143,5,5,5,5,,,
+SYN-000286,Cahaya Seri Catering Sdn. Bhd.,Rule-based baseline,105,3,3,3,3,,,It does not mention all the litigation cases.
+SYN-000286,Cahaya Seri Catering Sdn. Bhd.,LLM Version 8,168,5,5,5,5,,,
+SYN-001472,Everbright Murni Plastik Sdn. Bhd.,Rule-based baseline,86,5,4,4,3,,,
+SYN-001472,Everbright Murni Plastik Sdn. Bhd.,LLM Version 8,145,5,5,5,5,,,

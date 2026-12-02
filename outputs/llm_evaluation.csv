@@ -1,0 +1,11 @@
+﻿Registration Number,Company,Selection Reason,LLM Word Count,Factual Accuracy (1-5),Coverage (1-5),Relevance (1-5),Readability (1-5),Error Category,Errors or Missing Facts,Evaluation Notes
+SYN-000923,Everbright Mega Kopi Sdn. Bhd.,Declining revenue and negative cash flow,170,4,5,4,5,Unsupported Interpretation,,The signal of cash outflow from capital expenditures or financing activities is not verified.
+SYN-001203,Pacific Seri Freight Sdn. Bhd.,Missing financials and plaintiff case,163,5,5,5,5,None Identified,,
+SYN-000545,Cahaya Golden Systems Sdn. Bhd.,Winding-up status and litigation,185,5,5,5,5,None Identified,,
+SYN-000785,Sejahtera Cahaya Technologies Sdn. Bhd.,Net loss and negative cash flow,155,4,5,4,5,Unsupported Interpretation,,The appointment of directors does not necessarily indicate stable governance structure.
+SYN-001158,Bestari Kirana Ladang Sdn. Bhd.,Only one financial year,138,5,5,5,5,None Identified,,
+SYN-000397,Pacific Pacific Education Sdn. Bhd.,Multiple litigation cases,166,5,5,5,5,None Identified,,
+SYN-001645,Unity Cahaya Bina Sdn. Bhd.,No financial flags or litigation,140,5,5,5,5,None Identified,,
+SYN-000029,Unity Global Trading Sdn. Bhd.,Negative free cash flow,165,4,5,4,5,Unsupported Interpretation,,The indication of cash outflow from investing or financing activities is not verified.
+SYN-000451,Mutiara Delima Bakery Sdn. Bhd.,Financial flags and litigation,168,5,5,5,5,None Identified,,
+SYN-000333,Gemilang Harmoni Enterprise Sdn. Bhd.,Missing financial statements,164,5,5,5,5,None Identified,,
