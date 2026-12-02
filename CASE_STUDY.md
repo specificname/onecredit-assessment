@@ -5,6 +5,10 @@
 **LLM:** `openai/gpt-oss-20b` accessed through the Groq API  
 **Data:** 50 synthetic company records, supplied in `data/companies.jsonl`
 
+
+## What a good summary is for this team, and why
+
+
 ## 1. Problem and objective
 
 The task was to build a system that converts structured company records into useful, readable summaries. Each record may contain company profile information, directors and shareholders, multiple years of financial statements and ratios, and litigation cases. A useful summary should communicate the most **material, verifiable information** without turning a stated legal claim into a confirmed liability or a financial indicator into an unsupported credit rating.
@@ -12,6 +16,10 @@ The task was to build a system that converts structured company records into use
 I used four quality criteria: **factual accuracy, information coverage, relevance, and readability**. Because these criteria can conflict, I implemented two methods: a deterministic baseline to establish a reproducible reference point, and an LLM-based method to improve selection and presentation of the source facts.
 
 **Outcome:** Both approaches generated summaries for all 50 companies. On a 20-company held-out test set, the LLM received a mean reviewer score of **4.89/5**, compared with **3.74/5** for the rule-based baseline. These are **subjective reviewer scores**, not independently certified accuracy rates. 
+
+
+## What I built
+
 
 ## 2. Data inspection and sampling
 
@@ -87,6 +95,10 @@ I began with a full-record LLM prompt and iteratively tested several development
 
 Specific development tests included Everbright Mega Kopi (declining revenue and free cash flow), Pacific Seri Freight (missing financial statements and plaintiff-side litigation), Cahaya Golden Systems (winding-up status and complex case history), and Sejahtera Cahaya Technologies (multiple years of net losses and negative cash flow). Once V8 was selected, its prompt and core preprocessing were **frozen before the 20-company holdout run**.
 
+
+## How I know whetehr it's good
+
+
 ## 5. Evaluation protocol
 
 Both approaches were reviewed against the supplied company records using four **equally weighted, manually scored** criteria on a 1–5 scale:
@@ -145,6 +157,10 @@ Further issues included describing the dataset's `state` field as the **legal pl
 The baseline has complementary weaknesses. Its fixed templates are concise and traceable, but can be mechanical and fail to prioritise litigation beyond a simple pending/recency heuristic. In particular, **omission is usually a coverage/relevance issue rather than a factual error**, provided the facts actually included are correct. 
 
 No model was retuned after viewing the held-out test cases. I preserve these issues as observed limitations rather than claiming that they were fixed on the same test set.
+
+
+## What I'd do next, and how I'd keep improving it
+
 
 ## 8. Limitations and potential improvements
 
